@@ -19,6 +19,7 @@
 #include "ping/ping_sock.h"
 #include "esp_lv_adapter.h"
 
+// CSI 组件
 static const char *TAG = "csi_api";
 
 typedef struct {

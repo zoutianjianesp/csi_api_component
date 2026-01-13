@@ -9,6 +9,8 @@
 extern "C" {
 #endif
 
+// CSI 组件
+
 typedef struct {
     uint8_t start[2];      
     uint32_t id;           
